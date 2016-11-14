@@ -17,7 +17,6 @@ Moreover, create one file named hibernate.cfg.xml in src directory of Eclipse an
 
 <!DOCTYPE hibernate-configuration PUBLIC
          "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
-
          "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
 
     <hibernate-configuration>
@@ -44,7 +43,9 @@ Moreover, create one file named hibernate.cfg.xml in src directory of Eclipse an
  
     </session-factory>
 
+
    </hibernate-configuration>
+
 
 
 Above code is all about to connect with your database. Please use correct username and password which you have configured in your MySQL. I recommend you to use MySQL workbench for easy configuration and test the connection because it has good GUI.
